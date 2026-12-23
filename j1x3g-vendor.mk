@@ -67,6 +67,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/j1x3g/proprietary/lib/libcordon.so:system/lib/libcordon.so \
     vendor/samsung/j1x3g/proprietary/lib/libengmode.so:system/lib/libengmode.so \
     vendor/samsung/j1x3g/proprietary/lib/libfactoryutil.so:system/lib/libfactoryutil.so \
+    vendor/samsung/j1x3g/proprietary/lib/libmemoryheapion.so:system/lib/libmemoryheapion.so \
     vendor/samsung/j1x3g/proprietary/lib/libmysound.so:system/lib/libmysound.so \
     vendor/samsung/j1x3g/proprietary/lib/libomission_avoidance.so:system/lib/libomission_avoidance.so \
     vendor/samsung/j1x3g/proprietary/lib/libsAMRNB.so:system/lib/libsAMRNB.so \
